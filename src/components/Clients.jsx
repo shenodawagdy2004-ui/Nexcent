@@ -1,7 +1,5 @@
-import { Globe2, GraduationCap, BriefcaseBusiness, Component, CircleStack, Infinity } from 'lucide-react'
-
-const logos = [Globe2, GraduationCap, BriefcaseBusiness, Component, CircleStack, Infinity, BriefcaseBusiness]
-
+import { Globe2, GraduationCap, BriefcaseBusiness, Component, Database, Infinity } from 'lucide-react'
+const logos = [Globe2, GraduationCap, BriefcaseBusiness, Component, Database, Infinity, BriefcaseBusiness]
 export default function Clients() {
   return (
     <section className="clients section" id="features">
